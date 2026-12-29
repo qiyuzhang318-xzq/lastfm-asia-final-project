@@ -23,7 +23,7 @@
 
 ## 数据来源与变量
 
-- 来源页：<https://snap.stanford.edu/data/lastfmAsia.html>
+- 来源页：<https://snap.stanford.edu/data/feather-lastfm-social.html>
 - 引用：Rozemberczki, B., & Sarkar, R. (2020). *Characteristic Functions on Graphs: Birds of a Feather, from Statistical Descriptors to Parametric Models*. arXiv:2005.07959.
 - 采集背景：公开 LastFM API 于 2020 年 3 月采集，节点为亚洲地区 LastFM 用户，边为互相关注关系。
 
