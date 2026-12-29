@@ -1,0 +1,3 @@
+﻿model,feature_set,test_users,unique_predictions,most_common_prediction,most_common_share,accuracy,majority_class_accuracy
+逻辑回归,兴趣特征,35,1,G4,1.0,0.0,0.2571428571428571
+逻辑回归,兴趣+网络,35,10,G17,0.2571428571428571,0.7142857142857143,0.2571428571428571

@@ -1,0 +1,344 @@
+{
+  "profile": {
+    "nodes": 7624,
+    "edges": 27806,
+    "density": 0.0009568849118596328,
+    "connected_components": 1,
+    "transitivity": 0.178622548153384,
+    "average_clustering": 0.219418424327086,
+    "average_degree": 7.2943336831059815,
+    "median_degree": 4.0,
+    "max_degree": 216,
+    "unique_artists": 7842,
+    "likes": 3014361,
+    "likes_per_user_mean": 395.3778856243442,
+    "likes_per_user_std": 226.55897802763567,
+    "likes_per_user_median": 400.0,
+    "likes_per_user_min": 0,
+    "likes_per_user_max": 944,
+    "users_without_artists": 173,
+    "artist_popularity_min": 101,
+    "artist_popularity_median": 205.0,
+    "artist_popularity_mean": 384.3867635807192,
+    "artist_popularity_max": 5532,
+    "top_artist_id": 4111,
+    "top_artist_users": 5532,
+    "top_10_artist_incidence_share": 0.014477031782191981,
+    "niche_popularity_threshold": 136.0,
+    "class_count": 18,
+    "largest_group": "G17",
+    "largest_group_share": 0.2061909758656873,
+    "smallest_group": "G4",
+    "smallest_group_size": 16,
+    "duplicate_undirected_edges_removed": 0
+  },
+  "group_similarity": {
+    "least_similar_pair": [
+      "G0",
+      "G1"
+    ],
+    "least_similar_cosine": 0.5858711013796243,
+    "most_similar_pair": [
+      "G6",
+      "G14"
+    ],
+    "most_similar_cosine": 0.9669775299003918,
+    "mean_off_diagonal_cosine": 0.7655742532096486
+  },
+  "social": {
+    "similarity": {
+      "metric": "余弦相似度",
+      "edge_mean": 0.25774998039952,
+      "edge_median": 0.2642871642277389,
+      "nonedge_mean": 0.11709865248025991,
+      "nonedge_median": 0.10400001474992226,
+      "mean_difference": 0.1406513279192601,
+      "mann_whitney_p": 0.0,
+      "cliffs_delta": 0.6622352168596706,
+      "negative_pairs": 100000
+    },
+    "jaccard": {
+      "metric": "Jaccard 相似度",
+      "edge_mean": 0.14497700715929238,
+      "edge_median": 0.14422940327907266,
+      "nonedge_mean": 0.059856017535599645,
+      "nonedge_median": 0.0486679711898294,
+      "mean_difference": 0.08512098962369273,
+      "mann_whitney_p": 0.0,
+      "cliffs_delta": 0.6381196277781773,
+      "negative_pairs": 100000
+    },
+    "non_edges_sampled": 100000,
+    "same_group_edge_share": 0.8738761418398907,
+    "same_group_random_degree_weighted": 0.12305164981078066,
+    "same_group_excess_percentage_points": 75.08244920291101,
+    "group_modularity": 0.75082449202911,
+    "link_model": [
+      {
+        "term": "余弦相似度",
+        "sample_standard_deviation": 0.11103453120212328,
+        "coefficient_per_1sd": 0.956178473742787,
+        "coefficient_per_1_raw_unit": 8.611541503266167,
+        "odds_ratio_per_1sd": 2.6017348531940367,
+        "odds_ratio_per_1_raw_unit": 5494.712269707667,
+        "odds_ratio_per_0.1_raw": 2.3658897109374126
+      },
+      {
+        "term": "同群体",
+        "sample_standard_deviation": 0.45064432022209805,
+        "coefficient_per_1sd": 1.5722829103983629,
+        "coefficient_per_1_raw_unit": 3.4889664417016735,
+        "odds_ratio_per_1sd": 4.817633875810741,
+        "odds_ratio_per_1_raw_unit": 32.75207902355562,
+        "odds_ratio_per_0.1_raw": null
+      },
+      {
+        "term": "对数度数之和",
+        "sample_standard_deviation": 1.563966058750014,
+        "coefficient_per_1sd": 1.4964765197852856,
+        "coefficient_per_1_raw_unit": 0.9568471843828448,
+        "odds_ratio_per_1sd": 4.465925714814267,
+        "odds_ratio_per_1_raw_unit": 2.603475242816651,
+        "odds_ratio_per_0.1_raw": null
+      },
+      {
+        "term": "对数度数差绝对值",
+        "sample_standard_deviation": 0.7746930566075705,
+        "coefficient_per_1sd": -0.11727366494303224,
+        "coefficient_per_1_raw_unit": -0.15138081326891062,
+        "odds_ratio_per_1sd": 0.8893417781907934,
+        "odds_ratio_per_1_raw_unit": 0.8595203195854177,
+        "odds_ratio_per_0.1_raw": null
+      }
+    ],
+    "correlations": [
+      {
+        "network_position": "degree",
+        "interest_feature": "兴趣广度",
+        "spearman_rho": 0.253816886346015,
+        "p_value": 2.185953352144943e-112,
+        "fdr_q_value": 2.6231440225739314e-111
+      },
+      {
+        "network_position": "degree",
+        "interest_feature": "艺人平均受欢迎度",
+        "spearman_rho": -0.06379428251661777,
+        "p_value": 3.5607137848685525e-08,
+        "fdr_q_value": 6.104080774060376e-08
+      },
+      {
+        "network_position": "degree",
+        "interest_feature": "小众艺人占比",
+        "spearman_rho": 0.03269671731372566,
+        "p_value": 0.004763079485831142,
+        "fdr_q_value": 0.00571569538299737
+      },
+      {
+        "network_position": "pagerank",
+        "interest_feature": "兴趣广度",
+        "spearman_rho": 0.23678377770094552,
+        "p_value": 1.2222443065690957e-97,
+        "fdr_q_value": 7.333465839414574e-97
+      },
+      {
+        "network_position": "pagerank",
+        "interest_feature": "艺人平均受欢迎度",
+        "spearman_rho": -0.09814928967000776,
+        "p_value": 2.0442285774166393e-17,
+        "fdr_q_value": 6.132685732249917e-17
+      },
+      {
+        "network_position": "pagerank",
+        "interest_feature": "小众艺人占比",
+        "spearman_rho": 0.08141187898714708,
+        "p_value": 1.95142415980129e-12,
+        "fdr_q_value": 4.683417983523096e-12
+      },
+      {
+        "network_position": "clustering",
+        "interest_feature": "兴趣广度",
+        "spearman_rho": 0.06763647206906782,
+        "p_value": 3.3897471977727977e-09,
+        "fdr_q_value": 6.7794943955455955e-09
+      },
+      {
+        "network_position": "clustering",
+        "interest_feature": "艺人平均受欢迎度",
+        "spearman_rho": 0.04731563813532727,
+        "p_value": 4.391575234010736e-05,
+        "fdr_q_value": 6.587362851016104e-05
+      },
+      {
+        "network_position": "clustering",
+        "interest_feature": "小众艺人占比",
+        "spearman_rho": -0.03763580656189248,
+        "p_value": 0.0011569027865184725,
+        "fdr_q_value": 0.0015425370486912967
+      },
+      {
+        "network_position": "triangles",
+        "interest_feature": "兴趣广度",
+        "spearman_rho": 0.19734306932686152,
+        "p_value": 8.299559589737295e-68,
+        "fdr_q_value": 3.319823835894918e-67
+      },
+      {
+        "network_position": "triangles",
+        "interest_feature": "艺人平均受欢迎度",
+        "spearman_rho": -0.013267298774552289,
+        "p_value": 0.25217579618537916,
+        "fdr_q_value": 0.2751008685658682
+      },
+      {
+        "network_position": "triangles",
+        "interest_feature": "小众艺人占比",
+        "spearman_rho": -0.009257042581792359,
+        "p_value": 0.4243232704645625,
+        "fdr_q_value": 0.4243232704645625
+      }
+    ],
+    "most_negative_correlation": {
+      "network_position": "pagerank",
+      "interest_feature": "艺人平均受欢迎度",
+      "spearman_rho": -0.09814928967000776,
+      "p_value": 2.0442285774166393e-17,
+      "fdr_q_value": 6.132685732249917e-17
+    },
+    "most_positive_correlation": {
+      "network_position": "degree",
+      "interest_feature": "兴趣广度",
+      "spearman_rho": 0.253816886346015,
+      "p_value": 2.185953352144943e-112,
+      "fdr_q_value": 2.6231440225739314e-111
+    }
+  },
+  "model": {
+    "seed": 20261227,
+    "train_size": 6099,
+    "test_size": 1525,
+    "test_share": 0.2,
+    "cv_folds": 3,
+    "best_model": "逻辑回归",
+    "best_feature_set": "兴趣+网络",
+    "best_result": {
+      "model": "逻辑回归",
+      "feature_set": "兴趣+网络",
+      "cv_macro_f1": 0.803547658734968,
+      "accuracy": 0.8734426229508196,
+      "balanced_accuracy": 0.7664132236343474,
+      "macro_f1": 0.7797526331429045,
+      "weighted_f1": 0.8723203499424306
+    },
+    "model_results": [
+      {
+        "model": "逻辑回归",
+        "feature_set": "兴趣+网络",
+        "cv_macro_f1": 0.803547658734968,
+        "accuracy": 0.8734426229508196,
+        "balanced_accuracy": 0.7664132236343474,
+        "macro_f1": 0.7797526331429045,
+        "weighted_f1": 0.8723203499424306
+      },
+      {
+        "model": "随机森林",
+        "feature_set": "网络特征",
+        "cv_macro_f1": 0.7784933789876778,
+        "accuracy": 0.8504918032786886,
+        "balanced_accuracy": 0.7463234449888713,
+        "macro_f1": 0.7421072278526242,
+        "weighted_f1": 0.8486678616506971
+      },
+      {
+        "model": "随机森林",
+        "feature_set": "兴趣+网络",
+        "cv_macro_f1": 0.7609831181980957,
+        "accuracy": 0.8688524590163934,
+        "balanced_accuracy": 0.7337298931040982,
+        "macro_f1": 0.7524080535054972,
+        "weighted_f1": 0.8611035232325865
+      },
+      {
+        "model": "逻辑回归",
+        "feature_set": "网络特征",
+        "cv_macro_f1": 0.759905193953813,
+        "accuracy": 0.8596721311475409,
+        "balanced_accuracy": 0.7386384053816347,
+        "macro_f1": 0.7604148041708337,
+        "weighted_f1": 0.8537211195977347
+      },
+      {
+        "model": "逻辑回归",
+        "feature_set": "兴趣特征",
+        "cv_macro_f1": 0.5689613446121793,
+        "accuracy": 0.7829508196721311,
+        "balanced_accuracy": 0.5699131827338217,
+        "macro_f1": 0.6047115055806297,
+        "weighted_f1": 0.7851317115999515
+      },
+      {
+        "model": "随机森林",
+        "feature_set": "兴趣特征",
+        "cv_macro_f1": 0.4785820244419574,
+        "accuracy": 0.7350819672131148,
+        "balanced_accuracy": 0.4542438974084002,
+        "macro_f1": 0.4764297388938668,
+        "weighted_f1": 0.7165564090757278
+      }
+    ],
+    "modality_permutation": [
+      {
+        "permuted_block": "兴趣特征",
+        "baseline_macro_f1": 0.7797526331429045,
+        "permuted_macro_f1_mean": 0.6879862211972025,
+        "permuted_macro_f1_std": 0.006170238738011902,
+        "mean_drop": 0.09176641194570201,
+        "relative_drop": 0.11768656884918023,
+        "repeats": 10
+      },
+      {
+        "permuted_block": "网络特征",
+        "baseline_macro_f1": 0.7797526331429045,
+        "permuted_macro_f1_mean": 0.11079904385811504,
+        "permuted_macro_f1_std": 0.009030378528843712,
+        "mean_drop": 0.6689535892847895,
+        "relative_drop": 0.8579048801521534,
+        "repeats": 10
+      }
+    ],
+    "zero_artist_subgroup": {
+      "test_users": 35,
+      "models": [
+        {
+          "model": "逻辑回归",
+          "feature_set": "兴趣特征",
+          "test_users": 35,
+          "unique_predictions": 1,
+          "most_common_prediction": "G4",
+          "most_common_share": 1.0,
+          "accuracy": 0.0,
+          "majority_class_accuracy": 0.2571428571428571
+        },
+        {
+          "model": "逻辑回归",
+          "feature_set": "兴趣+网络",
+          "test_users": 35,
+          "unique_predictions": 10,
+          "most_common_prediction": "G17",
+          "most_common_share": 0.2571428571428571,
+          "accuracy": 0.7142857142857143,
+          "majority_class_accuracy": 0.2571428571428571
+        }
+      ]
+    },
+    "majority_class_baseline": "G17",
+    "accuracy_baseline_most_frequent": 0.20590163934426228,
+    "macro_f1_baseline_most_frequent": 0.018971663343604617,
+    "tuning_candidate_count": 54,
+    "selection_rule": "highest training-set CV Macro-F1; test set only for final confirmation",
+    "rf_tuning_trees": 180,
+    "rf_final_trees": 180,
+    "network_feature_count": 39,
+    "artist_feature_count": 7842
+  },
+  "runtime_seconds": 949.9639685153961
+}
